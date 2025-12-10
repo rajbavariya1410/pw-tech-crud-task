@@ -1,0 +1,35 @@
+{
+  "employees": [
+    {
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "department": "Engineering",
+      "role": "Frontend Developer",
+      "status": "active",
+      "joinDate": "2023-01-15",
+      "id": "1"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Acme Corp",
+      "contactPerson": "Bob Smith",
+      "email": "contact@acme.com",
+      "phone": "123-456-7890",
+      "address": "123 Main St, Anytown, USA",
+      "status": "inactive",
+      "joinDate": "2022-11-20",
+      "id": "1"
+    },
+    {
+      "name": "BAVARIYA RAJ HARESHBHAI",
+      "contactPerson": "Amit Rathod",
+      "email": "rajbavariya1410@gmail.com",
+      "phone": "08234854631",
+      "address": "Bhagavatpara Menrod",
+      "status": "active",
+      "joinDate": "2025-12-10",
+      "id": "bb29"
+    }
+  ]
+}
